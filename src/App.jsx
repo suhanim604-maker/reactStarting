@@ -236,12 +236,14 @@
 
 
 import React from 'react'
-import Registration from "./Registration";
+// import Digitalclock from './Digitalclock'
+import Registration from './Registration'
 
 function App() {
   return (
     <>
-      <Registration/>
+    <Registration/>
+      {/* <Digitalclock/> */}
     </>
   )
 }

@@ -236,14 +236,18 @@
 
 
 import React from 'react'
-// import Digitalclock from './Digitalclock'
-import Registration from './Registration'
+import Digitalclock from './Digitalclock'
+// import Registration from './Registration'
+// import AutoFocus from './AutoFocus'
+// import StopWatch from './StopWatch'
 
 function App() {
   return (
     <>
-    <Registration/>
-      {/* <Digitalclock/> */}
+    {/* <Registration/> */}
+      <Digitalclock/>
+      {/* <AutoFocus/> */}
+      {/* <StopWatch/> */}
     </>
   )
 }
